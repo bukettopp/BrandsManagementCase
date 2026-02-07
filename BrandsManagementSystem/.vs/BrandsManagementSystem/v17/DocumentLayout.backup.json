@@ -1,0 +1,1132 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Brands\\BrandsManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{77513AE0-9D5A-44BA-9BAF-EF3BCF837842}|Presentation\\BrandsManagementSystemAPI\\BrandsManagementSystemAPI.csproj|c:\\brands\\brandsmanagementsystem\\presentation\\brandsmanagementsystemapi\\controllers\\applicationservicescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77513AE0-9D5A-44BA-9BAF-EF3BCF837842}|Presentation\\BrandsManagementSystemAPI\\BrandsManagementSystemAPI.csproj|solutionrelative:presentation\\brandsmanagementsystemapi\\controllers\\applicationservicescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77513AE0-9D5A-44BA-9BAF-EF3BCF837842}|Presentation\\BrandsManagementSystemAPI\\BrandsManagementSystemAPI.csproj|c:\\brands\\brandsmanagementsystem\\presentation\\brandsmanagementsystemapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77513AE0-9D5A-44BA-9BAF-EF3BCF837842}|Presentation\\BrandsManagementSystemAPI\\BrandsManagementSystemAPI.csproj|solutionrelative:presentation\\brandsmanagementsystemapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77513AE0-9D5A-44BA-9BAF-EF3BCF837842}|Presentation\\BrandsManagementSystemAPI\\BrandsManagementSystemAPI.csproj|c:\\brands\\brandsmanagementsystem\\presentation\\brandsmanagementsystemapi\\extensions\\configureexceptionhandlerextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77513AE0-9D5A-44BA-9BAF-EF3BCF837842}|Presentation\\BrandsManagementSystemAPI\\BrandsManagementSystemAPI.csproj|solutionrelative:presentation\\brandsmanagementsystemapi\\extensions\\configureexceptionhandlerextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77513AE0-9D5A-44BA-9BAF-EF3BCF837842}|Presentation\\BrandsManagementSystemAPI\\BrandsManagementSystemAPI.csproj|c:\\brands\\brandsmanagementsystem\\presentation\\brandsmanagementsystemapi\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77513AE0-9D5A-44BA-9BAF-EF3BCF837842}|Presentation\\BrandsManagementSystemAPI\\BrandsManagementSystemAPI.csproj|solutionrelative:presentation\\brandsmanagementsystemapi\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77513AE0-9D5A-44BA-9BAF-EF3BCF837842}|Presentation\\BrandsManagementSystemAPI\\BrandsManagementSystemAPI.csproj|c:\\brands\\brandsmanagementsystem\\presentation\\brandsmanagementsystemapi\\controllers\\authorizationendpointscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77513AE0-9D5A-44BA-9BAF-EF3BCF837842}|Presentation\\BrandsManagementSystemAPI\\BrandsManagementSystemAPI.csproj|solutionrelative:presentation\\brandsmanagementsystemapi\\controllers\\authorizationendpointscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B28AF2D7-830F-457A-BB15-73962D9B9D55}|Infrastructure\\Infrastructure\\Infrastructure.csproj|c:\\brands\\brandsmanagementsystem\\infrastructure\\infrastructure\\services\\configurations\\applicationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B28AF2D7-830F-457A-BB15-73962D9B9D55}|Infrastructure\\Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\infrastructure\\services\\configurations\\applicationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77513AE0-9D5A-44BA-9BAF-EF3BCF837842}|Presentation\\BrandsManagementSystemAPI\\BrandsManagementSystemAPI.csproj|c:\\brands\\brandsmanagementsystem\\presentation\\brandsmanagementsystemapi\\filters\\rolepermissionfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77513AE0-9D5A-44BA-9BAF-EF3BCF837842}|Presentation\\BrandsManagementSystemAPI\\BrandsManagementSystemAPI.csproj|solutionrelative:presentation\\brandsmanagementsystemapi\\filters\\rolepermissionfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\features\\commands\\product\\createproduct\\createproductcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\features\\commands\\product\\createproduct\\createproductcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77513AE0-9D5A-44BA-9BAF-EF3BCF837842}|Presentation\\BrandsManagementSystemAPI\\BrandsManagementSystemAPI.csproj|c:\\brands\\brandsmanagementsystem\\presentation\\brandsmanagementsystemapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77513AE0-9D5A-44BA-9BAF-EF3BCF837842}|Presentation\\BrandsManagementSystemAPI\\BrandsManagementSystemAPI.csproj|solutionrelative:presentation\\brandsmanagementsystemapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB45F83-EBBD-4442-A9F0-67597D204087}|Infrastructure\\Persistence\\Persistence.csproj|c:\\brands\\brandsmanagementsystem\\infrastructure\\persistence\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB45F83-EBBD-4442-A9F0-67597D204087}|Infrastructure\\Persistence\\Persistence.csproj|solutionrelative:infrastructure\\persistence\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB45F83-EBBD-4442-A9F0-67597D204087}|Infrastructure\\Persistence\\Persistence.csproj|c:\\brands\\brandsmanagementsystem\\infrastructure\\persistence\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB45F83-EBBD-4442-A9F0-67597D204087}|Infrastructure\\Persistence\\Persistence.csproj|solutionrelative:infrastructure\\persistence\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\features\\commands\\appuser\\loginuser\\loginusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\features\\commands\\appuser\\loginuser\\loginusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77513AE0-9D5A-44BA-9BAF-EF3BCF837842}|Presentation\\BrandsManagementSystemAPI\\BrandsManagementSystemAPI.csproj|c:\\brands\\brandsmanagementsystem\\presentation\\brandsmanagementsystemapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77513AE0-9D5A-44BA-9BAF-EF3BCF837842}|Presentation\\BrandsManagementSystemAPI\\BrandsManagementSystemAPI.csproj|solutionrelative:presentation\\brandsmanagementsystemapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\features\\commands\\appuser\\createuser\\createusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\features\\commands\\appuser\\createuser\\createusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77513AE0-9D5A-44BA-9BAF-EF3BCF837842}|Presentation\\BrandsManagementSystemAPI\\BrandsManagementSystemAPI.csproj|c:\\brands\\brandsmanagementsystem\\presentation\\brandsmanagementsystemapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77513AE0-9D5A-44BA-9BAF-EF3BCF837842}|Presentation\\BrandsManagementSystemAPI\\BrandsManagementSystemAPI.csproj|solutionrelative:presentation\\brandsmanagementsystemapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\features\\queries\\product\\getallproduct\\getallproductqueryrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\features\\queries\\product\\getallproduct\\getallproductqueryrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\requestparameters\\pagination.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\requestparameters\\pagination.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB45F83-EBBD-4442-A9F0-67597D204087}|Infrastructure\\Persistence\\Persistence.csproj|c:\\brands\\brandsmanagementsystem\\infrastructure\\persistence\\services\\authorizationendpointservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB45F83-EBBD-4442-A9F0-67597D204087}|Infrastructure\\Persistence\\Persistence.csproj|solutionrelative:infrastructure\\persistence\\services\\authorizationendpointservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\features\\commands\\authorizationendpoint\\assignroleendpointcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\features\\commands\\authorizationendpoint\\assignroleendpointcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\features\\commands\\authorizationendpoint\\assignroleendpointcommandrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\features\\commands\\authorizationendpoint\\assignroleendpointcommandrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB45F83-EBBD-4442-A9F0-67597D204087}|Infrastructure\\Persistence\\Persistence.csproj|c:\\brands\\brandsmanagementsystem\\infrastructure\\persistence\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB45F83-EBBD-4442-A9F0-67597D204087}|Infrastructure\\Persistence\\Persistence.csproj|solutionrelative:infrastructure\\persistence\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB45F83-EBBD-4442-A9F0-67597D204087}|Infrastructure\\Persistence\\Persistence.csproj|c:\\brands\\brandsmanagementsystem\\infrastructure\\persistence\\repositories\\menu\\menureadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB45F83-EBBD-4442-A9F0-67597D204087}|Infrastructure\\Persistence\\Persistence.csproj|solutionrelative:infrastructure\\persistence\\repositories\\menu\\menureadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB45F83-EBBD-4442-A9F0-67597D204087}|Infrastructure\\Persistence\\Persistence.csproj|c:\\brands\\brandsmanagementsystem\\infrastructure\\persistence\\repositories\\menu\\menuwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB45F83-EBBD-4442-A9F0-67597D204087}|Infrastructure\\Persistence\\Persistence.csproj|solutionrelative:infrastructure\\persistence\\repositories\\menu\\menuwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB45F83-EBBD-4442-A9F0-67597D204087}|Infrastructure\\Persistence\\Persistence.csproj|c:\\brands\\brandsmanagementsystem\\infrastructure\\persistence\\repositories\\endpoint\\endpointreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB45F83-EBBD-4442-A9F0-67597D204087}|Infrastructure\\Persistence\\Persistence.csproj|solutionrelative:infrastructure\\persistence\\repositories\\endpoint\\endpointreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB45F83-EBBD-4442-A9F0-67597D204087}|Infrastructure\\Persistence\\Persistence.csproj|c:\\brands\\brandsmanagementsystem\\infrastructure\\persistence\\repositories\\endpoint\\endpointwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB45F83-EBBD-4442-A9F0-67597D204087}|Infrastructure\\Persistence\\Persistence.csproj|solutionrelative:infrastructure\\persistence\\repositories\\endpoint\\endpointwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB45F83-EBBD-4442-A9F0-67597D204087}|Infrastructure\\Persistence\\Persistence.csproj|c:\\brands\\brandsmanagementsystem\\infrastructure\\persistence\\repositories\\readrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB45F83-EBBD-4442-A9F0-67597D204087}|Infrastructure\\Persistence\\Persistence.csproj|solutionrelative:infrastructure\\persistence\\repositories\\readrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\repositories\\menu\\imenureadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\repositories\\menu\\imenureadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\repositories\\endpoint\\iendpointwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\repositories\\endpoint\\iendpointwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\repositories\\endpoint\\iendpointreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\repositories\\endpoint\\iendpointreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\repositories\\menu\\imenuwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\repositories\\menu\\imenuwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E780342A-5151-4F3D-93C5-CD7808C3A20F}|Core\\Domain\\Domain.csproj|c:\\brands\\brandsmanagementsystem\\core\\domain\\entities\\endpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E780342A-5151-4F3D-93C5-CD7808C3A20F}|Core\\Domain\\Domain.csproj|solutionrelative:core\\domain\\entities\\endpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB45F83-EBBD-4442-A9F0-67597D204087}|Infrastructure\\Persistence\\Persistence.csproj|c:\\brands\\brandsmanagementsystem\\infrastructure\\persistence\\contexts\\brandsapidbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB45F83-EBBD-4442-A9F0-67597D204087}|Infrastructure\\Persistence\\Persistence.csproj|solutionrelative:infrastructure\\persistence\\contexts\\brandsapidbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\abstractions\\services\\iauthorizationendpointservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\abstractions\\services\\iauthorizationendpointservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E780342A-5151-4F3D-93C5-CD7808C3A20F}|Core\\Domain\\Domain.csproj|c:\\brands\\brandsmanagementsystem\\core\\domain\\entities\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E780342A-5151-4F3D-93C5-CD7808C3A20F}|Core\\Domain\\Domain.csproj|solutionrelative:core\\domain\\entities\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\features\\queries\\authorizationendpoint\\getrolestoendpoint\\getrolestoendpointqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\features\\queries\\authorizationendpoint\\getrolestoendpoint\\getrolestoendpointqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\features\\queries\\authorizationendpoint\\getrolestoendpoint\\getrolestoendpointqueryresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\features\\queries\\authorizationendpoint\\getrolestoendpoint\\getrolestoendpointqueryresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\features\\commands\\appuser\\assignroletouser\\assignroletousercommandrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\features\\commands\\appuser\\assignroletouser\\assignroletousercommandrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\features\\queries\\authorizationendpoint\\getrolestoendpoint\\getrolestoendpointqueryrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\features\\queries\\authorizationendpoint\\getrolestoendpoint\\getrolestoendpointqueryrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\features\\commands\\authorizationendpoint\\assignroleendpointcommandresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\features\\commands\\authorizationendpoint\\assignroleendpointcommandresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB45F83-EBBD-4442-A9F0-67597D204087}|Infrastructure\\Persistence\\Persistence.csproj|c:\\brands\\brandsmanagementsystem\\infrastructure\\persistence\\services\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB45F83-EBBD-4442-A9F0-67597D204087}|Infrastructure\\Persistence\\Persistence.csproj|solutionrelative:infrastructure\\persistence\\services\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\features\\queries\\role\\getroles\\getrolesqueryrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\features\\queries\\role\\getroles\\getrolesqueryrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\features\\queries\\role\\getroles\\getrolesqueryresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\features\\queries\\role\\getroles\\getrolesqueryresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\features\\commands\\role\\createrole\\createrolecommandresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\features\\commands\\role\\createrole\\createrolecommandresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\features\\queries\\role\\getroles\\getrolesqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\features\\queries\\role\\getroles\\getrolesqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\features\\queries\\role\\getrolebyid\\getrolebyidqueryresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\features\\queries\\role\\getrolebyid\\getrolebyidqueryresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\features\\queries\\role\\getrolebyid\\getrolebyidqueryrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\features\\queries\\role\\getrolebyid\\getrolebyidqueryrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\features\\queries\\role\\getrolebyid\\getrolebyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\features\\queries\\role\\getrolebyid\\getrolebyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\features\\commands\\role\\updaterole\\updaterolecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\features\\commands\\role\\updaterole\\updaterolecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\features\\commands\\role\\updaterole\\updaterolecommandresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\features\\commands\\role\\updaterole\\updaterolecommandresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\features\\commands\\role\\deleterole\\deleterolecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\features\\commands\\role\\deleterole\\deleterolecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\features\\commands\\role\\deleterole\\deleterolecommandrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\features\\commands\\role\\deleterole\\deleterolecommandrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\features\\commands\\role\\deleterole\\deleterolecommandresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\features\\commands\\role\\deleterole\\deleterolecommandresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\features\\commands\\role\\updaterole\\updaterolecommandrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\features\\commands\\role\\updaterole\\updaterolecommandrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\features\\commands\\role\\createrole\\createrolecommandrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\features\\commands\\role\\createrole\\createrolecommandrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\features\\commands\\role\\createrole\\createrolecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\features\\commands\\role\\createrole\\createrolecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\abstractions\\services\\iroleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\abstractions\\services\\iroleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\abstractions\\services\\configurations\\iapplicationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\abstractions\\services\\configurations\\iapplicationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B28AF2D7-830F-457A-BB15-73962D9B9D55}|Infrastructure\\Infrastructure\\Infrastructure.csproj|c:\\brands\\brandsmanagementsystem\\infrastructure\\infrastructure\\services\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B28AF2D7-830F-457A-BB15-73962D9B9D55}|Infrastructure\\Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\infrastructure\\services\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\dtos\\configuration\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\dtos\\configuration\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\dtos\\configuration\\action.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\dtos\\configuration\\action.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\consts\\authorizedefinitionconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\consts\\authorizedefinitionconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\customattributes\\authorizedefinitionattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\customattributes\\authorizedefinitionattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\enums\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\enums\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\abstractions\\token\\itokenhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\abstractions\\token\\itokenhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\features\\commands\\appuser\\assignroletouser\\assignroletousercommandhandle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\features\\commands\\appuser\\assignroletouser\\assignroletousercommandhandle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\features\\commands\\appuser\\passwordreset\\passwordresetcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\features\\commands\\appuser\\passwordreset\\passwordresetcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|c:\\brands\\brandsmanagementsystem\\core\\application\\abstractions\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B5C3BC-93EE-415E-AB54-63B3F9A935AB}|Core\\Application\\Application.csproj|solutionrelative:core\\application\\abstractions\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB45F83-EBBD-4442-A9F0-67597D204087}|Infrastructure\\Persistence\\Persistence.csproj|c:\\brands\\brandsmanagementsystem\\infrastructure\\persistence\\migrations\\20260118071651_migson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB45F83-EBBD-4442-A9F0-67597D204087}|Infrastructure\\Persistence\\Persistence.csproj|solutionrelative:infrastructure\\persistence\\migrations\\20260118071651_migson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Presentation\\BrandsManagementSystemAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Presentation\\BrandsManagementSystemAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Presentation\\BrandsManagementSystemAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Presentation\\BrandsManagementSystemAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T20:02:10.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginUserCommandHandler.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Commands\\AppUser\\LoginUser\\LoginUserCommandHandler.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Features\\Commands\\AppUser\\LoginUser\\LoginUserCommandHandler.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Commands\\AppUser\\LoginUser\\LoginUserCommandHandler.cs",
+              "RelativeToolTip": "Core\\Application\\Features\\Commands\\AppUser\\LoginUser\\LoginUserCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T20:02:10.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Infrastructure\\Persistence\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistence\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Infrastructure\\Persistence\\Services\\AuthService.cs",
+              "RelativeToolTip": "Infrastructure\\Persistence\\Services\\AuthService.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAASwEQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T20:02:10.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Presentation\\BrandsManagementSystemAPI\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Presentation\\BrandsManagementSystemAPI\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Presentation\\BrandsManagementSystemAPI\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Presentation\\BrandsManagementSystemAPI\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T20:02:10.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Infrastructure\\Persistence\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistence\\Services\\UserService.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Infrastructure\\Persistence\\Services\\UserService.cs",
+              "RelativeToolTip": "Infrastructure\\Persistence\\Services\\UserService.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAArwHMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T06:39:46.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Presentation\\BrandsManagementSystemAPI\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Presentation\\BrandsManagementSystemAPI\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Presentation\\BrandsManagementSystemAPI\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Presentation\\BrandsManagementSystemAPI\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAQwC8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T20:02:10.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CreateProductCommandHandler.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Commands\\Product\\CreateProduct\\CreateProductCommandHandler.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Features\\Commands\\Product\\CreateProduct\\CreateProductCommandHandler.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Commands\\Product\\CreateProduct\\CreateProductCommandHandler.cs",
+              "RelativeToolTip": "Core\\Application\\Features\\Commands\\Product\\CreateProduct\\CreateProductCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T20:02:10.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApplicationServicesController.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Presentation\\BrandsManagementSystemAPI\\Controllers\\ApplicationServicesController.cs",
+              "RelativeDocumentMoniker": "Presentation\\BrandsManagementSystemAPI\\Controllers\\ApplicationServicesController.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Presentation\\BrandsManagementSystemAPI\\Controllers\\ApplicationServicesController.cs",
+              "RelativeToolTip": "Presentation\\BrandsManagementSystemAPI\\Controllers\\ApplicationServicesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T22:24:50.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthorizationEndpointsController.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Presentation\\BrandsManagementSystemAPI\\Controllers\\AuthorizationEndpointsController.cs",
+              "RelativeDocumentMoniker": "Presentation\\BrandsManagementSystemAPI\\Controllers\\AuthorizationEndpointsController.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Presentation\\BrandsManagementSystemAPI\\Controllers\\AuthorizationEndpointsController.cs",
+              "RelativeToolTip": "Presentation\\BrandsManagementSystemAPI\\Controllers\\AuthorizationEndpointsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T23:12:32.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApplicationService.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Infrastructure\\Infrastructure\\Services\\Configurations\\ApplicationService.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Infrastructure\\Services\\Configurations\\ApplicationService.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Infrastructure\\Infrastructure\\Services\\Configurations\\ApplicationService.cs",
+              "RelativeToolTip": "Infrastructure\\Infrastructure\\Services\\Configurations\\ApplicationService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T22:16:09.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RolesController.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Presentation\\BrandsManagementSystemAPI\\Controllers\\RolesController.cs",
+              "RelativeDocumentMoniker": "Presentation\\BrandsManagementSystemAPI\\Controllers\\RolesController.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Presentation\\BrandsManagementSystemAPI\\Controllers\\RolesController.cs",
+              "RelativeToolTip": "Presentation\\BrandsManagementSystemAPI\\Controllers\\RolesController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T22:46:11.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ConfigureExceptionHandlerExtension.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Presentation\\BrandsManagementSystemAPI\\Extensions\\ConfigureExceptionHandlerExtension.cs",
+              "RelativeDocumentMoniker": "Presentation\\BrandsManagementSystemAPI\\Extensions\\ConfigureExceptionHandlerExtension.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Presentation\\BrandsManagementSystemAPI\\Extensions\\ConfigureExceptionHandlerExtension.cs",
+              "RelativeToolTip": "Presentation\\BrandsManagementSystemAPI\\Extensions\\ConfigureExceptionHandlerExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T20:49:30.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RolePermissionFilter.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Presentation\\BrandsManagementSystemAPI\\Filters\\RolePermissionFilter.cs",
+              "RelativeDocumentMoniker": "Presentation\\BrandsManagementSystemAPI\\Filters\\RolePermissionFilter.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Presentation\\BrandsManagementSystemAPI\\Filters\\RolePermissionFilter.cs",
+              "RelativeToolTip": "Presentation\\BrandsManagementSystemAPI\\Filters\\RolePermissionFilter.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAUwBQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T06:33:11.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CreateUserCommandHandler.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Commands\\AppUser\\CreateUser\\CreateUserCommandHandler.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Features\\Commands\\AppUser\\CreateUser\\CreateUserCommandHandler.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Commands\\AppUser\\CreateUser\\CreateUserCommandHandler.cs",
+              "RelativeToolTip": "Core\\Application\\Features\\Commands\\AppUser\\CreateUser\\CreateUserCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T20:02:10.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Presentation\\BrandsManagementSystemAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Presentation\\BrandsManagementSystemAPI\\Program.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Presentation\\BrandsManagementSystemAPI\\Program.cs",
+              "RelativeToolTip": "Presentation\\BrandsManagementSystemAPI\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAGoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T20:02:11.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MenuWriteRepository.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Infrastructure\\Persistence\\Repositories\\Menu\\MenuWriteRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistence\\Repositories\\Menu\\MenuWriteRepository.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Infrastructure\\Persistence\\Repositories\\Menu\\MenuWriteRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Persistence\\Repositories\\Menu\\MenuWriteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T23:47:35.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "EndpointReadRepository.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Infrastructure\\Persistence\\Repositories\\Endpoint\\EndpointReadRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistence\\Repositories\\Endpoint\\EndpointReadRepository.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Infrastructure\\Persistence\\Repositories\\Endpoint\\EndpointReadRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Persistence\\Repositories\\Endpoint\\EndpointReadRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T23:41:27.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "20260118071651_migson.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Infrastructure\\Persistence\\Migrations\\20260118071651_migson.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistence\\Migrations\\20260118071651_migson.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Infrastructure\\Persistence\\Migrations\\20260118071651_migson.cs",
+              "RelativeToolTip": "Infrastructure\\Persistence\\Migrations\\20260118071651_migson.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T07:16:52.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AuthorizationEndpointService.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Infrastructure\\Persistence\\Services\\AuthorizationEndpointService.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistence\\Services\\AuthorizationEndpointService.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Infrastructure\\Persistence\\Services\\AuthorizationEndpointService.cs",
+              "RelativeToolTip": "Infrastructure\\Persistence\\Services\\AuthorizationEndpointService.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAzwDoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T23:34:41.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Pagination.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\RequestParameters\\Pagination.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\RequestParameters\\Pagination.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\RequestParameters\\Pagination.cs",
+              "RelativeToolTip": "Core\\Application\\RequestParameters\\Pagination.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T07:08:43.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GetAllProductQueryRequest.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Queries\\Product\\GetAllProduct\\GetAllProductQueryRequest.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Features\\Queries\\Product\\GetAllProduct\\GetAllProductQueryRequest.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Queries\\Product\\GetAllProduct\\GetAllProductQueryRequest.cs",
+              "RelativeToolTip": "Core\\Application\\Features\\Queries\\Product\\GetAllProduct\\GetAllProductQueryRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvw0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T07:12:29.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AssignRoleEndpointCommandRequest.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Commands\\AuthorizationEndpoint\\AssignRoleEndpointCommandRequest.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Features\\Commands\\AuthorizationEndpoint\\AssignRoleEndpointCommandRequest.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Commands\\AuthorizationEndpoint\\AssignRoleEndpointCommandRequest.cs",
+              "RelativeToolTip": "Core\\Application\\Features\\Commands\\AuthorizationEndpoint\\AssignRoleEndpointCommandRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvw4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T23:15:35.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MenuReadRepository.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Infrastructure\\Persistence\\Repositories\\Menu\\MenuReadRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistence\\Repositories\\Menu\\MenuReadRepository.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Infrastructure\\Persistence\\Repositories\\Menu\\MenuReadRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Persistence\\Repositories\\Menu\\MenuReadRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T23:50:05.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ServiceRegistration.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Infrastructure\\Persistence\\ServiceRegistration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistence\\ServiceRegistration.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Infrastructure\\Persistence\\ServiceRegistration.cs",
+              "RelativeToolTip": "Infrastructure\\Persistence\\ServiceRegistration.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAQwCgAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T20:06:18.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AssignRoleEndpointCommandHandler.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Commands\\AuthorizationEndpoint\\AssignRoleEndpointCommandHandler.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Features\\Commands\\AuthorizationEndpoint\\AssignRoleEndpointCommandHandler.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Commands\\AuthorizationEndpoint\\AssignRoleEndpointCommandHandler.cs",
+              "RelativeToolTip": "Core\\Application\\Features\\Commands\\AuthorizationEndpoint\\AssignRoleEndpointCommandHandler.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAIwBQAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T23:14:53.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "EndpointWriteRepository.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Infrastructure\\Persistence\\Repositories\\Endpoint\\EndpointWriteRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistence\\Repositories\\Endpoint\\EndpointWriteRepository.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Infrastructure\\Persistence\\Repositories\\Endpoint\\EndpointWriteRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Persistence\\Repositories\\Endpoint\\EndpointWriteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T23:43:34.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ReadRepository.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Infrastructure\\Persistence\\Repositories\\ReadRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistence\\Repositories\\ReadRepository.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Infrastructure\\Persistence\\Repositories\\ReadRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Persistence\\Repositories\\ReadRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T23:56:03.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IMenuReadRepository.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Repositories\\Menu\\IMenuReadRepository.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Repositories\\Menu\\IMenuReadRepository.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Repositories\\Menu\\IMenuReadRepository.cs",
+              "RelativeToolTip": "Core\\Application\\Repositories\\Menu\\IMenuReadRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T23:45:40.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IEndpointWriteRepository.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Repositories\\Endpoint\\IEndpointWriteRepository.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Repositories\\Endpoint\\IEndpointWriteRepository.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Repositories\\Endpoint\\IEndpointWriteRepository.cs",
+              "RelativeToolTip": "Core\\Application\\Repositories\\Endpoint\\IEndpointWriteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T23:44:17.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IEndpointReadRepository.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Repositories\\Endpoint\\IEndpointReadRepository.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Repositories\\Endpoint\\IEndpointReadRepository.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Repositories\\Endpoint\\IEndpointReadRepository.cs",
+              "RelativeToolTip": "Core\\Application\\Repositories\\Endpoint\\IEndpointReadRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T23:40:29.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IMenuWriteRepository.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Repositories\\Menu\\IMenuWriteRepository.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Repositories\\Menu\\IMenuWriteRepository.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Repositories\\Menu\\IMenuWriteRepository.cs",
+              "RelativeToolTip": "Core\\Application\\Repositories\\Menu\\IMenuWriteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T23:47:00.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "BrandsAPIDbContext.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Infrastructure\\Persistence\\Contexts\\BrandsAPIDbContext.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistence\\Contexts\\BrandsAPIDbContext.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Infrastructure\\Persistence\\Contexts\\BrandsAPIDbContext.cs",
+              "RelativeToolTip": "Infrastructure\\Persistence\\Contexts\\BrandsAPIDbContext.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAADwvxIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T23:36:22.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Endpoint.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Domain\\Entities\\Endpoint.cs",
+              "RelativeDocumentMoniker": "Core\\Domain\\Entities\\Endpoint.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Domain\\Entities\\Endpoint.cs",
+              "RelativeToolTip": "Core\\Domain\\Entities\\Endpoint.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwAkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T22:10:27.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Domain\\Entities\\Menu.cs",
+              "RelativeDocumentMoniker": "Core\\Domain\\Entities\\Menu.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Domain\\Entities\\Menu.cs",
+              "RelativeToolTip": "Core\\Domain\\Entities\\Menu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T22:09:42.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IAuthorizationEndpointService.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Abstractions\\Services\\IAuthorizationEndpointService.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Abstractions\\Services\\IAuthorizationEndpointService.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Abstractions\\Services\\IAuthorizationEndpointService.cs",
+              "RelativeToolTip": "Core\\Application\\Abstractions\\Services\\IAuthorizationEndpointService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T23:21:17.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "GetRolesToEndpointQueryHandler.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Queries\\AuthorizationEndpoint\\GetRolesToEndpoint\\GetRolesToEndpointQueryHandler.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Features\\Queries\\AuthorizationEndpoint\\GetRolesToEndpoint\\GetRolesToEndpointQueryHandler.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Queries\\AuthorizationEndpoint\\GetRolesToEndpoint\\GetRolesToEndpointQueryHandler.cs",
+              "RelativeToolTip": "Core\\Application\\Features\\Queries\\AuthorizationEndpoint\\GetRolesToEndpoint\\GetRolesToEndpointQueryHandler.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAYwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T23:18:03.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "GetRolesToEndpointQueryResponse.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Queries\\AuthorizationEndpoint\\GetRolesToEndpoint\\GetRolesToEndpointQueryResponse.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Features\\Queries\\AuthorizationEndpoint\\GetRolesToEndpoint\\GetRolesToEndpointQueryResponse.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Queries\\AuthorizationEndpoint\\GetRolesToEndpoint\\GetRolesToEndpointQueryResponse.cs",
+              "RelativeToolTip": "Core\\Application\\Features\\Queries\\AuthorizationEndpoint\\GetRolesToEndpoint\\GetRolesToEndpointQueryResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T23:18:58.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AssignRoleToUserCommandRequest.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Commands\\AppUser\\AssignRoleToUser\\AssignRoleToUserCommandRequest.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Features\\Commands\\AppUser\\AssignRoleToUser\\AssignRoleToUserCommandRequest.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Commands\\AppUser\\AssignRoleToUser\\AssignRoleToUserCommandRequest.cs",
+              "RelativeToolTip": "Core\\Application\\Features\\Commands\\AppUser\\AssignRoleToUser\\AssignRoleToUserCommandRequest.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T23:22:47.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "GetRolesToEndpointQueryRequest.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Queries\\AuthorizationEndpoint\\GetRolesToEndpoint\\GetRolesToEndpointQueryRequest.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Features\\Queries\\AuthorizationEndpoint\\GetRolesToEndpoint\\GetRolesToEndpointQueryRequest.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Queries\\AuthorizationEndpoint\\GetRolesToEndpoint\\GetRolesToEndpointQueryRequest.cs",
+              "RelativeToolTip": "Core\\Application\\Features\\Queries\\AuthorizationEndpoint\\GetRolesToEndpoint\\GetRolesToEndpointQueryRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvw0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T23:18:34.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "AssignRoleEndpointCommandResponse.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Commands\\AuthorizationEndpoint\\AssignRoleEndpointCommandResponse.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Features\\Commands\\AuthorizationEndpoint\\AssignRoleEndpointCommandResponse.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Commands\\AuthorizationEndpoint\\AssignRoleEndpointCommandResponse.cs",
+              "RelativeToolTip": "Core\\Application\\Features\\Commands\\AuthorizationEndpoint\\AssignRoleEndpointCommandResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T23:16:24.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "RoleService.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Infrastructure\\Persistence\\Services\\RoleService.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistence\\Services\\RoleService.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Infrastructure\\Persistence\\Services\\RoleService.cs",
+              "RelativeToolTip": "Infrastructure\\Persistence\\Services\\RoleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T22:42:21.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "GetRolesQueryRequest.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Queries\\Role\\GetRoles\\GetRolesQueryRequest.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Features\\Queries\\Role\\GetRoles\\GetRolesQueryRequest.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Queries\\Role\\GetRoles\\GetRolesQueryRequest.cs",
+              "RelativeToolTip": "Core\\Application\\Features\\Queries\\Role\\GetRoles\\GetRolesQueryRequest.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T23:04:31.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "GetRolesQueryResponse.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Queries\\Role\\GetRoles\\GetRolesQueryResponse.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Features\\Queries\\Role\\GetRoles\\GetRolesQueryResponse.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Queries\\Role\\GetRoles\\GetRolesQueryResponse.cs",
+              "RelativeToolTip": "Core\\Application\\Features\\Queries\\Role\\GetRoles\\GetRolesQueryResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T23:04:58.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "CreateRoleCommandResponse.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Commands\\Role\\CreateRole\\CreateRoleCommandResponse.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Features\\Commands\\Role\\CreateRole\\CreateRoleCommandResponse.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Commands\\Role\\CreateRole\\CreateRoleCommandResponse.cs",
+              "RelativeToolTip": "Core\\Application\\Features\\Commands\\Role\\CreateRole\\CreateRoleCommandResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T22:51:37.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "GetRolesQueryHandler.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Queries\\Role\\GetRoles\\GetRolesQueryHandler.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Features\\Queries\\Role\\GetRoles\\GetRolesQueryHandler.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Queries\\Role\\GetRoles\\GetRolesQueryHandler.cs",
+              "RelativeToolTip": "Core\\Application\\Features\\Queries\\Role\\GetRoles\\GetRolesQueryHandler.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwBkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T23:03:54.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "GetRoleByIdQueryResponse.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Queries\\Role\\GetRoleById\\GetRoleByIdQueryResponse.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Features\\Queries\\Role\\GetRoleById\\GetRoleByIdQueryResponse.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Queries\\Role\\GetRoleById\\GetRoleByIdQueryResponse.cs",
+              "RelativeToolTip": "Core\\Application\\Features\\Queries\\Role\\GetRoleById\\GetRoleByIdQueryResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T23:02:22.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "GetRoleByIdQueryRequest.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Queries\\Role\\GetRoleById\\GetRoleByIdQueryRequest.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Features\\Queries\\Role\\GetRoleById\\GetRoleByIdQueryRequest.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Queries\\Role\\GetRoleById\\GetRoleByIdQueryRequest.cs",
+              "RelativeToolTip": "Core\\Application\\Features\\Queries\\Role\\GetRoleById\\GetRoleByIdQueryRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T23:01:14.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "GetRoleByIdQueryHandler.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Queries\\Role\\GetRoleById\\GetRoleByIdQueryHandler.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Features\\Queries\\Role\\GetRoleById\\GetRoleByIdQueryHandler.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Queries\\Role\\GetRoleById\\GetRoleByIdQueryHandler.cs",
+              "RelativeToolTip": "Core\\Application\\Features\\Queries\\Role\\GetRoleById\\GetRoleByIdQueryHandler.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAQwBcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T23:00:39.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "UpdateRoleCommandHandler.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Commands\\Role\\UpdateRole\\UpdateRoleCommandHandler.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Features\\Commands\\Role\\UpdateRole\\UpdateRoleCommandHandler.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Commands\\Role\\UpdateRole\\UpdateRoleCommandHandler.cs",
+              "RelativeToolTip": "Core\\Application\\Features\\Commands\\Role\\UpdateRole\\UpdateRoleCommandHandler.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAuwAkAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T22:55:43.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "UpdateRoleCommandResponse.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Commands\\Role\\UpdateRole\\UpdateRoleCommandResponse.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Features\\Commands\\Role\\UpdateRole\\UpdateRoleCommandResponse.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Commands\\Role\\UpdateRole\\UpdateRoleCommandResponse.cs",
+              "RelativeToolTip": "Core\\Application\\Features\\Commands\\Role\\UpdateRole\\UpdateRoleCommandResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T22:56:54.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "DeleteRoleCommandHandler.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Commands\\Role\\DeleteRole\\DeleteRoleCommandHandler.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Features\\Commands\\Role\\DeleteRole\\DeleteRoleCommandHandler.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Commands\\Role\\DeleteRole\\DeleteRoleCommandHandler.cs",
+              "RelativeToolTip": "Core\\Application\\Features\\Commands\\Role\\DeleteRole\\DeleteRoleCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T22:52:33.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "DeleteRoleCommandRequest.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Commands\\Role\\DeleteRole\\DeleteRoleCommandRequest.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Features\\Commands\\Role\\DeleteRole\\DeleteRoleCommandRequest.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Commands\\Role\\DeleteRole\\DeleteRoleCommandRequest.cs",
+              "RelativeToolTip": "Core\\Application\\Features\\Commands\\Role\\DeleteRole\\DeleteRoleCommandRequest.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAgAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T22:53:10.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "DeleteRoleCommandResponse.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Commands\\Role\\DeleteRole\\DeleteRoleCommandResponse.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Features\\Commands\\Role\\DeleteRole\\DeleteRoleCommandResponse.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Commands\\Role\\DeleteRole\\DeleteRoleCommandResponse.cs",
+              "RelativeToolTip": "Core\\Application\\Features\\Commands\\Role\\DeleteRole\\DeleteRoleCommandResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T22:53:39.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "UpdateRoleCommandRequest.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Commands\\Role\\UpdateRole\\UpdateRoleCommandRequest.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Features\\Commands\\Role\\UpdateRole\\UpdateRoleCommandRequest.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Commands\\Role\\UpdateRole\\UpdateRoleCommandRequest.cs",
+              "RelativeToolTip": "Core\\Application\\Features\\Commands\\Role\\UpdateRole\\UpdateRoleCommandRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T22:56:17.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "CreateRoleCommandRequest.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Commands\\Role\\CreateRole\\CreateRoleCommandRequest.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Features\\Commands\\Role\\CreateRole\\CreateRoleCommandRequest.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Commands\\Role\\CreateRole\\CreateRoleCommandRequest.cs",
+              "RelativeToolTip": "Core\\Application\\Features\\Commands\\Role\\CreateRole\\CreateRoleCommandRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T22:51:09.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "CreateRoleCommandHandler.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Commands\\Role\\CreateRole\\CreateRoleCommandHandler.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Features\\Commands\\Role\\CreateRole\\CreateRoleCommandHandler.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Commands\\Role\\CreateRole\\CreateRoleCommandHandler.cs",
+              "RelativeToolTip": "Core\\Application\\Features\\Commands\\Role\\CreateRole\\CreateRoleCommandHandler.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T22:50:32.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "IRoleService.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Abstractions\\Services\\IRoleService.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Abstractions\\Services\\IRoleService.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Abstractions\\Services\\IRoleService.cs",
+              "RelativeToolTip": "Core\\Application\\Abstractions\\Services\\IRoleService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwAwAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T22:40:40.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\DTOs\\Configuration\\Menu.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\DTOs\\Configuration\\Menu.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\DTOs\\Configuration\\Menu.cs",
+              "RelativeToolTip": "Core\\Application\\DTOs\\Configuration\\Menu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T22:14:09.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Action.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\DTOs\\Configuration\\Action.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\DTOs\\Configuration\\Action.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\DTOs\\Configuration\\Action.cs",
+              "RelativeToolTip": "Core\\Application\\DTOs\\Configuration\\Action.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvw0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T22:12:46.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "IApplicationService.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Abstractions\\Services\\Configurations\\IApplicationService.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Abstractions\\Services\\Configurations\\IApplicationService.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Abstractions\\Services\\Configurations\\IApplicationService.cs",
+              "RelativeToolTip": "Core\\Application\\Abstractions\\Services\\Configurations\\IApplicationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T22:08:29.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "AuthorizeDefinitionConstants.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Consts\\AuthorizeDefinitionConstants.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Consts\\AuthorizeDefinitionConstants.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Consts\\AuthorizeDefinitionConstants.cs",
+              "RelativeToolTip": "Core\\Application\\Consts\\AuthorizeDefinitionConstants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T21:28:23.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "ServiceRegistration.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Infrastructure\\Infrastructure\\Services\\ServiceRegistration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Infrastructure\\Services\\ServiceRegistration.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Infrastructure\\Infrastructure\\Services\\ServiceRegistration.cs",
+              "RelativeToolTip": "Infrastructure\\Infrastructure\\Services\\ServiceRegistration.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwBQAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T20:11:12.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "AuthorizeDefinitionAttribute.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\CustomAttributes\\AuthorizeDefinitionAttribute.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\CustomAttributes\\AuthorizeDefinitionAttribute.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\CustomAttributes\\AuthorizeDefinitionAttribute.cs",
+              "RelativeToolTip": "Core\\Application\\CustomAttributes\\AuthorizeDefinitionAttribute.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA2wA0AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T21:18:13.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Enums\\Class1.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Enums\\Class1.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Enums\\Class1.cs",
+              "RelativeToolTip": "Core\\Application\\Enums\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvw4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T21:21:26.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "AssignRoleToUserCommandHandle.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Commands\\AppUser\\AssignRoleToUser\\AssignRoleToUserCommandHandle.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Features\\Commands\\AppUser\\AssignRoleToUser\\AssignRoleToUserCommandHandle.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Commands\\AppUser\\AssignRoleToUser\\AssignRoleToUserCommandHandle.cs",
+              "RelativeToolTip": "Core\\Application\\Features\\Commands\\AppUser\\AssignRoleToUser\\AssignRoleToUserCommandHandle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T20:06:08.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "ITokenHandler.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Abstractions\\Token\\ITokenHandler.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Abstractions\\Token\\ITokenHandler.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Abstractions\\Token\\ITokenHandler.cs",
+              "RelativeToolTip": "Core\\Application\\Abstractions\\Token\\ITokenHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T20:11:03.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "PasswordResetCommandHandler.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Commands\\AppUser\\PasswordReset\\PasswordResetCommandHandler.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Features\\Commands\\AppUser\\PasswordReset\\PasswordResetCommandHandler.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Features\\Commands\\AppUser\\PasswordReset\\PasswordResetCommandHandler.cs",
+              "RelativeToolTip": "Core\\Application\\Features\\Commands\\AppUser\\PasswordReset\\PasswordResetCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T20:03:21.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Abstractions\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Core\\Application\\Abstractions\\Services\\IAuthService.cs",
+              "ToolTip": "C:\\Brands\\BrandsManagementSystem\\Core\\Application\\Abstractions\\Services\\IAuthService.cs",
+              "RelativeToolTip": "Core\\Application\\Abstractions\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T20:03:12.058Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

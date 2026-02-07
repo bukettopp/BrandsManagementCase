@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "EfieFBzn+CJUxdlUSRXhjpbWDfcRSsdv+aJnO2LsLOs=",
+  "Source": "BrandsManagementSystemAPI",
+  "BasePath": "_content/BrandsManagementSystemAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
